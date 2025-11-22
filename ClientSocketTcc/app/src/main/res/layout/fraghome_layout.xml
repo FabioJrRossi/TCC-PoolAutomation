@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_home_1080x1920_low"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/txtResponse"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:textAlignment="center"
+        android:textColor="#333333"
+        android:textSize="20sp"
+        android:textStyle="italic"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Conectado" />
+
+    <TextView
+        android:id="@+id/tvSensorOne"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="8dp"
+        android:gravity="center"
+        android:text="-- ºC"
+        android:textColor="#000000"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@+id/tvSensorTwo"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtResponse" />
+
+    <TextView
+        android:id="@+id/tvLabelPiscina"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Piscina"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@+id/tvSensorOne"
+        app:layout_constraintStart_toStartOf="@+id/tvSensorOne"
+        app:layout_constraintTop_toBottomOf="@+id/tvSensorOne" />
+
+    <TextView
+        android:id="@+id/tvSensorTwo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:gravity="center"
+        android:text="-- ºC"
+        android:textColor="#000000"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@+id/tvSensorOne"
+        app:layout_constraintTop_toTopOf="@id/tvSensorOne" />
+
+    <TextView
+        android:id="@+id/tvLabelSolar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Solar"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@+id/tvSensorTwo"
+        app:layout_constraintStart_toStartOf="@+id/tvSensorTwo"
+        app:layout_constraintTop_toBottomOf="@+id/tvSensorTwo" />
+
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnFall"
+        style="@style/Widget.MaterialComponents.Button"
+        android:layout_width="0dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginEnd="8dp"
+        android:checkable="true"
+        android:text="@string/relay_fall"
+        app:backgroundTint="@color/toggle_fall_selector"
+        app:cornerRadius="12dp"
+        app:layout_constraintBottom_toTopOf="@+id/btnHydro"
+        app:layout_constraintEnd_toStartOf="@+id/btnFilter"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvLabelPiscina"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnFilter"
+        style="@style/Widget.MaterialComponents.Button"
+        android:layout_width="0dp"
+        android:layout_height="100dp"
+        android:layout_marginStart="8dp"
+        android:checkable="true"
+        android:text="@string/relay_filter"
+        app:backgroundTint="@color/toggle_filter_selector"
+        app:cornerRadius="12dp"
+        app:layout_constraintBottom_toBottomOf="@+id/btnFall"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@+id/btnFall"
+        app:layout_constraintTop_toTopOf="@+id/btnFall" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnHydro"
+        style="@style/Widget.MaterialComponents.Button"
+        android:layout_width="0dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="8dp"
+        android:checkable="true"
+        android:text="@string/relay_hydro"
+        app:backgroundTint="@color/toggle_hydro_selector"
+        app:cornerRadius="12dp"
+        app:layout_constraintBottom_toTopOf="@+id/swtAutoHeat"
+        app:layout_constraintEnd_toStartOf="@+id/btnHot"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnFall" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnHot"
+        style="@style/Widget.MaterialComponents.Button"
+        android:layout_width="0dp"
+        android:layout_height="100dp"
+        android:layout_marginStart="8dp"
+        android:checkable="true"
+        android:text="Aquecimento"
+        app:backgroundTint="@color/toggle_hot_selector"
+        app:cornerRadius="12dp"
+        app:layout_constraintBottom_toBottomOf="@+id/btnHydro"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@+id/btnHydro"
+        app:layout_constraintTop_toTopOf="@+id/btnHydro" />
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/swtAutoHeat"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="32dp"
+        android:minHeight="48dp"
+        android:text="Modo Auto Aquecimento Solar"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnHydro" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

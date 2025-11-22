@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Automação Piscina</string>
+    <string name="tab_text_1">Home</string>
+    <string name="tab_text_2">Led</string>
+    <string name="tab_text_3">Config</string>
+    <string name="strobe_effect">Strobe Effect</string>
+    <string name="rgb_turquese">Turquese</string>
+    <string name="rgb_purple">Purple</string>
+    <string name="rgb_red">Red</string>
+    <string name="rgb_green">Green</string>
+    <string name="rgb_blue">Blue</string>
+    <string name="color_loop">Color Loop</string>
+    <string name="rgb_orange">Orange</string>
+    <string name="local_connection">Rede Local</string>
+    <string name="cloud_connection">Internet</string>
+    <string name="txt_off">OFF</string>
+    <string name="txt_on">ON</string>
+    <string name="server_local_ip">192.168.0.105</string>
+    <string name="relay_fall">Cascata</string>
+    <string name="relay_fall_on">Cascata On</string>
+    <string name="relay_fall_off">Cascata Off</string>
+    <string name="relay_filter">Filter</string>
+    <string name="relay_filter_on">Filter On</string>
+    <string name="relay_filter_off">Filter Off</string>
+    <string name="relay_hydro">Hidromassagem</string>
+    <string name="relay_hydro_on">Hidromassagem On</string>
+    <string name="relay_hydro_off">Hidromassagem Off</string>
+    <string name="relay_hot">Aquecimento</string>
+    <string name="relay_hot_on">Aquecimento On</string>
+    <string name="relay_hot_off">Aquecimento Off</string>
+    <string name="sensor">00</string>
+</resources>

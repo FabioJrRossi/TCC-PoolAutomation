@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_home_1080x1920_low"
+    android:padding="16dp">
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnRbgRed"
+        style="@style/Widget.MaterialComponents.Button"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="8dp"
+        android:checkable="true"
+        android:text="@string/rgb_red"
+        android:textColor="#FFFFFF"
+        app:backgroundTint="#F44336"
+        app:cornerRadius="12dp"
+        app:layout_constraintEnd_toStartOf="@+id/btnRbgGreen"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintHorizontal_weight="1"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnRbgGreen"
+        style="@style/Widget.MaterialComponents.Button"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_marginEnd="8dp"
+        android:checkable="true"
+        android:text="@string/rgb_green"
+        android:textColor="#FFFFFF"
+        app:backgroundTint="#4CAF50"
+        app:cornerRadius="12dp"
+        app:layout_constraintEnd_toStartOf="@+id/btnRbgBlue"
+        app:layout_constraintStart_toEndOf="@+id/btnRbgRed"
+        app:layout_constraintTop_toTopOf="@+id/btnRbgRed"
+        app:layout_constraintHorizontal_weight="1"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnRbgBlue"
+        style="@style/Widget.MaterialComponents.Button"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:checkable="true"
+        android:text="@string/rgb_blue"
+        android:textColor="#FFFFFF"
+        app:backgroundTint="#2196F3"
+        app:cornerRadius="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/btnRbgGreen"
+        app:layout_constraintTop_toTopOf="@+id/btnRbgRed"
+        app:layout_constraintHorizontal_weight="1"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnRbgTurquese"
+        style="@style/Widget.MaterialComponents.Button"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="8dp"
+        android:checkable="true"
+        android:text="@string/rgb_turquese"
+        android:textColor="#FFFFFF"
+        app:backgroundTint="#00BCD4"
+        app:cornerRadius="12dp"
+        app:layout_constraintEnd_toStartOf="@+id/btnRbgOrange"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnRbgRed"
+        app:layout_constraintHorizontal_weight="1"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnRbgOrange"
+        style="@style/Widget.MaterialComponents.Button"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_marginEnd="8dp"
+        android:checkable="true"
+        android:text="@string/rgb_orange"
+        android:textColor="#FFFFFF"
+        app:backgroundTint="#FF9800"
+        app:cornerRadius="12dp"
+        app:layout_constraintEnd_toStartOf="@+id/btnRbgPurple"
+        app:layout_constraintStart_toEndOf="@+id/btnRbgTurquese"
+        app:layout_constraintTop_toTopOf="@+id/btnRbgTurquese"
+        app:layout_constraintHorizontal_weight="1"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnRbgPurple"
+        style="@style/Widget.MaterialComponents.Button"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:checkable="true"
+        android:text="@string/rgb_purple"
+        android:textColor="#FFFFFF"
+        app:backgroundTint="#9C27B0"
+        app:cornerRadius="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/btnRbgOrange"
+        app:layout_constraintTop_toTopOf="@+id/btnRbgTurquese"
+        app:layout_constraintHorizontal_weight="1"/>
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/swtLoopColor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:minHeight="48dp"
+        android:text="@string/color_loop"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@+id/btnRbgTurquese"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/swtStrobe"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:minHeight="48dp"
+        android:text="@string/strobe_effect"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@+id/swtLoopColor"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
